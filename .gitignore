@@ -1,0 +1,21 @@
+# Директории сборки и кэш Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+
+# Объектные и исполняемые файлы
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.idb
+*.ilk
+
+# Логи и временные файлы
+*.log
+*.tlog
+*.suo
+*.user
